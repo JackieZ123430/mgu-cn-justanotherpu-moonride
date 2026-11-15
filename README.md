@@ -37,9 +37,9 @@ The screenshots use demo data (a made-up PC and games, no box art).
 
 ## Install
 
-1. In the MGU Store, open **Sources** and add `JustAnotherPU/moonride` on the **Releases** channel
-   (as a default source: `JustAnotherPU/moonride:releases`).
-2. Add `JustAnotherPU/mgu-apps:releases` too (it is a default source once accepted). It has the shared tools
+1. In the MGU Store, open **Sources** and add `JustAnotherPU/moonride` and pick the **Releases**
+   channel. Type only `owner/repo`: the Store refuses a `:releases` at the end.
+2. Add `JustAnotherPU/mgu-apps` on Releases too (it is a default source once accepted). It has the shared tools
    **Node.js 22** (`jap-node22`), which Moonride's service runs on, and `jap-wireproxy` for playing away from home.
 3. Install **Moonride**. The Store installs what it needs first: the **Moonride streaming service**
    (`jap-moonride`), Node.js 22 from mgu-apps, and mgu-render if it is missing.
@@ -119,7 +119,7 @@ Moonride first tries the PC directly. If that fails, it tries jap-wireproxy, the
 through the first one that reaches the PC. One of them is enough; with both, Tailscale is the backup.
 
 1. Give the car internet through mgu-uplink (a phone hotspot, an LTE stick, ...).
-2. For your WireGuard server: install `jap-wireproxy` from the `JustAnotherPU/mgu-apps:releases` source and set it
+2. For your WireGuard server: install `jap-wireproxy` from the `JustAnotherPU/mgu-apps` source and set it
    up as its README says. Keep the PC's LAN address as **Host IP** if the server lets the car reach your home
    network.
 3. For Tailscale: install `iteriodev-tailscale` and IterioDev's Tailscale app from IterioDev/car-apps, and sign in
