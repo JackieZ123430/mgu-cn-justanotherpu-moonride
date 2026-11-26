@@ -8,6 +8,8 @@ Moonlight game streaming for the BMW iDrive 7 head unit (MGU). Moonride streams 
 PC to the car's centre screen at 1920 x 720, 60 fps, with the sound on the car's speakers. You play with a USB
 gamepad, the touchscreen or the iDrive controller.
 
+Write-up, with the setup away from home and the known limits: [Moonride on Everything Patched](https://everythingpatched.com/posts/moonride/).
+
 It is installed from the MGU Store. Nothing in it is tied to one car, PC or network: you pair it with your own PC
 the first time you open it.
 
